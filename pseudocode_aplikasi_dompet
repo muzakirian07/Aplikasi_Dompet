@@ -2,7 +2,6 @@ Program AplikasiDompet
 kamus
     saldo, pemasukan, kalipemasukan: integer
     pengeluaran, hargapengeluaran, kalipengeluaran, sisasaldo: integer
-    namapengeluaran: string
     confirm: boolean
     i: integer
 
