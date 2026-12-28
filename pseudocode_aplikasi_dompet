@@ -1,0 +1,40 @@
+Program AplikasiDompet
+kamus
+    saldo, pemasukan, kalipemasukan: integer
+    pengeluaran, hargapengeluaran, kalipengeluaran, sisasaldo: integer
+    namapengeluaran: string
+    confirm: boolean
+    i: integer
+
+algoritma
+    saldo <- 0
+
+    input(kalipemasukan)
+    for i <- 1 to kalipemasukan do
+        input(pemasukan)
+        saldo <- saldo + pemasukan
+    endfor
+    output("Rp", saldo)
+
+    hargapengeluaran <- 0
+
+    input(kalipengeluaran)
+    for i <- 1 to kalipengeluaran do
+        input(hargapengeluaran)
+        pengeluaran <- pengeluaran + hargapengeluaran
+    endfor
+    output("Rp", pengeluaran)
+
+    input(confirm)
+    if confirm == true then
+        if pengeluaran <= saldo then
+            sisasaldo <- saldo - pengeluaran
+            output("pembayaran terkonfirmasi")
+            output("Rp", sisasaldo)
+        else
+            output("saldo tidak mencukupi pembayaran")
+        endif
+    else
+        output("pembayaran dibatalkan")
+    endif
+endprogram
